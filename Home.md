@@ -16,3 +16,5 @@ StepMania accepts a number of command line arguments.
 * `--theme="themename"` - Sets the theme to use.
 * `--language=lang` - Sets the language to use.
 * `--ExportLuaInformation` - Exports Lua documentation to `Lua.xml`.
+
+[ideally we can link straight to the docs this way; here's the readme](../README.md)
